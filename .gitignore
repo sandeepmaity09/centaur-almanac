@@ -1,0 +1,8 @@
+# Raw session data never leaves the machine. Only redacted, distilled learnings are committed.
+raw/
+*.jsonl
+digests/
+.env
+.env.*
+.DS_Store
+__pycache__/
